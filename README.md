@@ -10,10 +10,11 @@ Every time you pay with Apple Pay, a Shortcuts automation sends the transaction 
 
 ## Demo
 
-▶️ **[Watch the demo video](media/demo.mp4)**
 
-<!-- To get an inline player, edit this README on github.com, drag the .mp4 file into the editor,
-     and replace the link above with the URL GitHub generates. -->
+
+https://github.com/user-attachments/assets/b15e1dd5-85a1-4e59-9dc4-903624aa46c4
+
+
 
 The video shows a Wallet payment arriving through the Shortcut, being categorized on the device and updating the dashboard. It also shows how you move an expense to another category and review the history of past months.
 

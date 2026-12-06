@@ -76,6 +76,12 @@ flowchart TD
 
 ---
 
+## How I build it
+
+I build ExpensesManager with agentic coding tools, which let me move much faster as a solo developer. I stay in charge of the architecture, the product decisions and the review of every change. Clear project rules, automated tests and end-to-end checks in the Simulator keep the agents' work reliable.
+
+---
+
 ## Status
 
 - ✅ Runs in the iOS Simulator and on my own iPhone (iOS 17+)
